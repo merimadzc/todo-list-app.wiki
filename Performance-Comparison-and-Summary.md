@@ -20,7 +20,7 @@
 
 ### todo-list-app
 
-| Pros(+)                                         | Cons (-)                  |
+| Pros(+)                                         | Cons(-)                   |
 |-------------------------------------------------|---------------------------|
 | Simple design                                   | Limited functionality     |
 | Basic functionality, easy to understand         | Only local storage in use |
@@ -33,7 +33,7 @@
 
 ### todolistme
 
-| Pros(+)                                    | Cons (-)                  |
+| Pros(+)                                    | Cons(-)                   |
 |--------------------------------------------|---------------------------|
 | Many functionalities                       | Slow loading time         |
 | The data can be saved locally and remotely | Memory consumption        |
