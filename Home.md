@@ -9,4 +9,4 @@
 
 * [Competitors App Performance](competitors-app-performance)
 * [Own App Performance](own-app-performance)
-* [Audits Comparison Summary](audits-comparison-summary)
+* [Performance Comparison and Summary](performance-comparison-and-summary)
